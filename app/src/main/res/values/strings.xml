@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Watch Deal Scanner</string>
+    <string name="channel_deals_name">Oportunități &amp; Oferte Ceasuri</string>
+    <string name="channel_deals_desc">Alerte locale pentru oferte noi cu scor ridicat și scăderi de preț.</string>
+    <string name="channel_auctions_name">Licitații Aproape de Final</string>
+    <string name="channel_auctions_desc">Notificări pentru licitațiile monitorizate care se încheie în curând.</string>
+    <string name="channel_scanner_name">Serviciu Scanare Fundal</string>
+    <string name="channel_scanner_desc">Starea curentă a scanării autonome pe dispozitiv.</string>
+    <string name="scan_service_running">Scanare activă pe dispozitiv…</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_deals">Oferte</string>
+    <string name="nav_profiles">Profiluri</string>
+    <string name="nav_sites">Site-uri</string>
+    <string name="nav_more">Centru</string>
+</resources>

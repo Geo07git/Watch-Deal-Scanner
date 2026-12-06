@@ -1,0 +1,6 @@
+{
+  "name": "Watch Deal Scanner",
+  "description": "Aplicație Android autonomă pentru monitorizarea globală a site-urilor de vânzare și licitații de ceasuri, cu bază de date Room locală, WorkManager, Opportunity Score și alerte.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
